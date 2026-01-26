@@ -1,0 +1,6 @@
+{"key":"counter:likes","value":250,"ts":1769412290409,"deleted":false}
+{"key":"counter:shares","value":75,"ts":1769412290409,"deleted":false}
+{"key":"timeout","value":30,"ts":1769412312817,"deleted":false}
+{"key":"user:2","value":"Bob","ts":1769412265334,"deleted":false}
+{"key":"user:3","value":"Charlie","ts":1769412265334,"deleted":false}
+{"key":"user:4","value":"David","ts":1769412312817,"deleted":false}
